@@ -1,1 +1,1 @@
-Installation Guide
+[Installation Guide](https://github.com/bphamel/blog/wiki/Installation-Guide)
