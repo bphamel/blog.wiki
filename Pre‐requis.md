@@ -1,3 +1,5 @@
+Install Visual Studio Code
+
 ### 1. Install NodeJs
 [Node.js](https://nodejs.org/en)
 ### 2. Install Python
