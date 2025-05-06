@@ -1,1 +1,2 @@
-1) Download NestJs 
+1. Install NestJs
+> npm i -g @nestjs/cli
