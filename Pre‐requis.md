@@ -11,3 +11,7 @@ _**To resolve this, you can install setuptools, which includes its own version o
 ### 4. Install MSVC v143 - VS 2022 C++ x64/x86 build tools
 * [Microsoft Doc](https://learn.microsoft.com/en-us/cpp/overview/visual-cpp-tools-and-features-in-visual-studio-editions?view=msvc-170)
 * [Slackoverflow info](https://stackoverflow.com/questions/40504552/how-to-install-visual-c-build-tools)
+
+### 5. Install MySQl
+[MySql Community Downloads](https://dev.mysql.com/downloads/installer/)
+_Installer le server seulement_
