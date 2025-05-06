@@ -1,0 +1,8 @@
+1. Install NodeJs
+[Node.js](https://nodejs.org/en)
+2. Install Python
+[Python](https://www.python.org/downloads/)
+3. Install Python setuptools for the version 3.13.3 and more...
+> python -m pip install setuptools
+**INFO: It looks like you're encountering an issue because the distutils module has been removed in Python 3.12 21. This module was deprecated in Python 3.10 and fully removed in Python 3.12 21.**
+**To resolve this, you can install setuptools, which includes its own version of distutils. You can do this by running:**
