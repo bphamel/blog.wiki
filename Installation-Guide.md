@@ -1,2 +1,2 @@
-1. Install NestJs
-> npm i -g @nestjs/cli
+### 1. Install NestJs
+`npm i -g @nestjs/cli`
